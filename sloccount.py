@@ -331,7 +331,7 @@ def print_report(result: AnalysisResult, drivers: CocomoDrivers, salary: float, 
     avg_staff = effort_pm / schedule_months if schedule_months > 0 else 0
 
     print("\n" + "═" * 80)
-    print("  CHRONICLE STUDIOS :: ADVANCED PROJECT INTELLIGENCE".center(80))
+    print("  ADVANCED PROJECT INTELLIGENCE (COCOMO II Post-Architecture Model)".center(80))
     print("  SLOCCount v" + VERSION + " | Analyzed at " + result.timestamp)
     print("═" * 80)
 
